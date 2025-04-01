@@ -1,7 +1,6 @@
 **SSL**
 
-[Home](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Certificados-SSL) <br>
-
+Associado a [Certificados SSL](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Certificados-SSL) <br>
 
 **SSL** - significa Secure Sockets Layer, uma tecnologia global de segurança padrão que permite a comunicação criptografada entre um navegador da Internet e um servidor da web. ... Para criar essa conexão segura, um certificado SSL (também conhecido como "certificado digital") é instalado em um servidor da web.
 
